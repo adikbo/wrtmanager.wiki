@@ -7,7 +7,11 @@ Waits for the password prompt and logs in.
 
 After the succesfull login invokes the uci command which changes the SSID.
 Almost on every device SSID can be changed using the wireless[0] device.
+
 Uci command used in this script:
+
+
 `uci set wireless.@wifi-iface\[0].ssid='$SSID'`
+
 
 Finally after succesfull execution there is an ip address written into logfile.
