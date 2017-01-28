@@ -7,6 +7,7 @@ To use the manager you need to copy the script files:
 - psk.sh
 - root.sh
 - lista.txt
+
 To any directory you want to. There is no need to install anything.
 
 Remember to add chmod +x to the scripts.
