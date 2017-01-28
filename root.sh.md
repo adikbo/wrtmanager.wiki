@@ -1,6 +1,6 @@
 Script used for root passowrd change.
 
-Very experimental version - you are using it on your own risk!
+**Very experimental version - you are using it on your own risk!**
 
 1st parameter - ip address
 2nd parameter - current root password
